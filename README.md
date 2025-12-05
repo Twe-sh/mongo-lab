@@ -1,6 +1,6 @@
-# mongodb-express-rest-api-example
+# mongo-lab
 
-Example for the article on MongoDB and Express JS web REST API tutorial.
+Group: Shuyi Huang, Baheer Noori
 
 ## How To Run
 
@@ -19,11 +19,7 @@ npm start
 
 3. Start the React app:
 ```
-cd app/listings/
+cd app
 npm install
 npm start
 ```
-
-## Disclaimer
-
-Use at your own risk; not a supported MongoDB product

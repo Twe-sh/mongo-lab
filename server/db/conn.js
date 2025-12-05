@@ -9,11 +9,16 @@ const client = new MongoClient(connectionString, {
 let dbConnection;
 
 module.exports = {
-  connectToServer: function (callback) {
-    // Implement Database connection
+  connectToServer: async function (callback) {
+    try {
+      dbConnection = await client.connect();
+      callback()
+    } catch(e) {
+      console.error(e);
+    }
   },
 
   getDb: function () {
-    return dbConnection;
+    return dbConnection.db("sample_training");;
   },
 };
